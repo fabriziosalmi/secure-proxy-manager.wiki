@@ -1,0 +1,1 @@
+Secure Proxy Manager · [README](https://github.com/fabriziosalmi/secure-proxy-manager#readme) · [Documentation](https://fabriziosalmi.github.io/secure-proxy-manager/) · [Report a bug](https://github.com/fabriziosalmi/secure-proxy-manager/issues/new) · [Report a vulnerability privately](https://github.com/fabriziosalmi/secure-proxy-manager/blob/main/SECURITY.md)
