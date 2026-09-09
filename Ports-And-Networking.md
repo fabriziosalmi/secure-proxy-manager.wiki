@@ -28,7 +28,7 @@ Five containers, plus an optional sixth:
 | `web` | React 19 and Vite, served by nginx | UI and HTTPS entry point. Terminates TLS, proxies the API and the WebSocket |
 | `backend` | Go, chi, SQLite, JWT | REST API, log ingestion, settings, auth, background workers. Around 20 MB of RAM |
 | `waf` | Go ICAP service | Inspects what Squid hands off over ICAP |
-| `proxy` | Squid on Ubuntu 22.04, `squid-openssl` | The forward proxy itself, on 3128, wired to the WAF |
+| `proxy` | Squid on Ubuntu 26.04 (digest-pinned), `squid-openssl` | The forward proxy itself, on 3128, wired to the WAF |
 | `dns` | dnsmasq | Sinkholes blacklisted domains at resolve time |
 | `tailscale` | Tailscale, optional | Remote access sidecar, behind a compose profile |
 

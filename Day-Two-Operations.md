@@ -2,9 +2,12 @@
 
 ## Updating
 
+**Read the CHANGELOG entry for the version you are moving to before you run anything.** Releases carry an "Action required" section when they need something from you, and skipping it is how an upgrade half-works. Two recent examples: 3.12.0 needs `INTERNAL_ALERT_TOKEN` set on both the `waf` and `backend` services, or the WAF drops its block notifications silently; 3.13.0 makes `GET /api/docs` require authentication.
+
 ```bash
 cd secure-proxy-manager
 git pull
+# read the new CHANGELOG entries, apply anything under "Action required" to .env
 docker compose up -d --build
 ```
 
@@ -73,4 +76,6 @@ It is HTTPS on 8443 with a self-signed certificate. Use `https://localhost:8443`
 
 ## Rotating the admin credential
 
-Do it in `.env` and restart, not from the UI: see [Known issues](Known-Issues) for why, and verify afterwards that the old password no longer works.
+Settings, Change Password. This is the normal path and it works; the bug that made it silently fail ([#230](https://github.com/fabriziosalmi/secure-proxy-manager/issues/230)) is fixed. Verify afterwards that the old password is actually rejected — worth doing after any credential rotation, not because this one is suspect.
+
+Editing `BASIC_AUTH_PASSWORD` in `.env` and restarting still works, and is the way in if you are locked out.

@@ -6,7 +6,7 @@ This wiki is the operational companion to the [documentation site](https://fabri
 
 ## In this wiki
 
-- **[Known issues](Known-Issues)**: open bugs that will affect you before you find them yourself, including one that silently does not do what the UI says it did
+- **[Known issues](Known-Issues)**: what is open, what changes how you operate the stack, and what was fixed in a release you may not have taken yet
 - **[Ports and networking](Ports-And-Networking)**: what listens where, which ports are host-bound, why the proxy refuses some clients, and the port conflict that stops a first install
 - **[Day-two operations](Day-Two-Operations)**: updating, backup and restore, health checks, and the end-to-end suite
 - **[Driving it from an agent](Driving-It-From-An-Agent)**: the bundled MCP server, its tools, and which of them change live proxy behaviour
